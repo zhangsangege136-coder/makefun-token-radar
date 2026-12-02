@@ -1,14 +1,8 @@
 # token-radar-01
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
-
-> NOTE FOR THE SUBMITTER: add the repository's own rank and reward badges
-> once this code lives on GitHub, following the competition's README template:
-> `https://make.fun/badge/token-radar-01/{owner}/{repo}/rank.svg` and
-> `https://make.fun/badge/token-radar-01/{owner}/{repo}/reward.svg`, with
-> `{owner}` and `{repo}` replaced by the real GitHub owner and repository
-> name. The GitHub About must also carry the make.fun homepage and the
-> `makefun` topic before submitting.
+[![rank](https://make.fun/badge/token-radar-01/zhangsangege136-coder/makefun-token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/zhangsangege136-coder/makefun-token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Token Radar ranks every protocol that records no token by what its token
 would be worth — priced off the live tokens in its own category.
@@ -79,4 +73,4 @@ directly with a hash, e.g. `index.html#detail=sentora-curator` or
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=token-radar-01&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=dxckkjj7&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
